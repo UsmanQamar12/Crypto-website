@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/static/css/main.993828bb.css",
+    "main.js": "/static/js/main.1984ae36.js",
+    "static/js/787.559b1d46.chunk.js": "/static/js/787.559b1d46.chunk.js",
+    "static/media/icofont.woff": "/static/media/icofont.dad3accba068281878f1.woff",
+    "static/media/icofont.woff2": "/static/media/icofont.9c33516aab48c61e3081.woff2",
+    "index.html": "/index.html",
+    "main.993828bb.css.map": "/static/css/main.993828bb.css.map",
+    "main.1984ae36.js.map": "/static/js/main.1984ae36.js.map",
+    "787.559b1d46.chunk.js.map": "/static/js/787.559b1d46.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.993828bb.css",
+    "static/js/main.1984ae36.js"
+  ]
+}
